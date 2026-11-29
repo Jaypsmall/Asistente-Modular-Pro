@@ -1,16 +1,16 @@
-# 🛠️ Taller Central - Asistente Modular Offline (Windows) 
+# 🛠️ Taller Central - Asistente Modular Offline (Windows)
 
 Asistente de escritorio modular, 100% offline y diseñado para entornos de desarrollo de alto rendimiento en Windows (optimizado para equipos con 16 GB de RAM), utilizando modelos locales para mantener total privacidad y escapar de bloqueos de API en la nube.
 
 <table width="100%">
   <tr>
-    <td align="left" width="75%">
+    <td align="left" width="80%">
       <img src="https://github.com/Jaypsmall/Asistente-Modular-Pro/blob/a919339f7515e74d928d29682a58ee6e615631f2/assets/GUI1234.png" width="100%" alt="Interfaz">
     </td>
-    <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" width="70%" alt="Windows">
+    <td align="center" width="20%">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" width="80%" alt="Windows">
       <br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="70%" alt="Python">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="80%" alt="Python">
     </td>
   </tr>
 </table>
