@@ -8,9 +8,9 @@ Asistente de escritorio modular, 100% offline y diseñado para entornos de desar
       <img src="https://github.com/Jaypsmall/Asistente-Modular-Pro/blob/a919339f7515e74d928d29682a58ee6e615631f2/assets/GUI1234.png" width="100%" alt="Interfaz">
     </td>
     <td align="center" width="20%">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" width="80%" alt="Windows">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" width="100%" alt="Windows">
       <br><br>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="80%" alt="Python">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="100%" alt="Python">
     </td>
   </tr>
 </table>
